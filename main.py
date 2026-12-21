@@ -20,9 +20,7 @@ from telegram.ext import (
 TOKEN = os.getenv("BOT_TOKEN")
 
 # GitHub Secrets ichida ADMIN_IDS nomi bilan ID yoziladi.
-ADMIN_IDS = [
-    int(x) for x in os.getenv("ADMIN_IDS", "").split(",") if x.strip()
-]
+ADMIN_IDS = [8945789723]
 
 DB_NAME = "bot.db"
 MAX_SIZE = 49 * 1024 * 1024
