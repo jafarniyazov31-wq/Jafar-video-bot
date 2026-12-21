@@ -193,8 +193,7 @@ async def get_video(update: Update, context: ContextTypes.DEFAULT_TYPE):
         logging.exception("Video yuklashda xatolik")
         await msg.edit_text(
             "❌ Video yuklanmadi.\n"
-            "Havola ochiq ekanini va video yuklashga ruxsat borligini tekshiring."
-        )
+            "Youtube havolasi qabul qilinmaydi iltimos faqat instagram va pinterest havolasidan foydalaning"
 
 
 async def admin(update: Update, context: ContextTypes.DEFAULT_TYPE):
