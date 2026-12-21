@@ -142,10 +142,8 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     add_user(user_id)
 
     await update.message.reply_text(
-        "👋 Salom! JAFAR VIDEO BOT\n\n"
-        "📥 Instagram yoki Pinterest video havolasini yuboring.\n\n"
-        "❌ YouTube havolalari qabul qilinmaydi."
-    )
+        "👋 Salom Xush Kelibsiz!\n\n"
+        "📥 Instagram yoki Pinterest video havolasini yuboring.\n\n
 
 
 async def get_video(update: Update, context: ContextTypes.DEFAULT_TYPE):
